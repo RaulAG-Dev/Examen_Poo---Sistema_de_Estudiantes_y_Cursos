@@ -2,6 +2,10 @@ public class Curso{
     private String nombreCurso;
     private int creditos;
 
+     public Curso(String nombre) { // <--- ¡Añadir este constructor!
+        this.nombre = nombre;
+    }
+
 
     //Setters y getters
 
